@@ -68,7 +68,7 @@ main{
     }
 
     .search-wrapper.active {
-      width: 300px;
+      width: 250px;
     }
 
     .search-box {
@@ -81,7 +81,7 @@ main{
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow:
-        0 10px 30px rgba(0, 0, 0, 0.28),
+        0 3px 10px rgba(0, 0, 0, 0.28),
         inset 0 1px 0 rgba(255, 255, 255, 0.08);
       overflow: hidden;
     }
@@ -91,7 +91,7 @@ main{
       background: rgba(255, 255, 255, 0.1);
       border-color: rgba(255, 255, 255, 0.18);
       box-shadow:
-        0 14px 40px rgba(0, 0, 0, 0.35),
+        0 4px 10px rgba(0, 0, 0, 0.35),
         0 0 0 1px rgba(255, 255, 255, 0.04) inset;
     }
 
@@ -110,7 +110,7 @@ main{
       background: linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
       box-shadow:
         inset 0 1px 1px rgba(255,255,255,0.1),
-        0 6px 18px rgba(0,0,0,0.18);
+        0 6px 9px rgba(0,0,0,0.18);
       z-index: 2;
     }
 
@@ -445,11 +445,46 @@ h1{
     min-width: 150px;
 } 
 
+/* page recette */
+
+.step-title {
+    display: flex;
+    align-items: center;
+    color: rgb(180, 60, 1) ;
+    gap: 15px;
+}
+
+.step-line {
+    flex: 1;
+    height: 2px;
+    background-color: rgba(197, 197, 197, 0.445);
+}
+
+.tags{
+    padding: 10px;
+    background-color: bisque;
+    border-radius: 8px;
+}
+
+.avatar{
+    max-width: 100px;
+}
+
+.carte-reponse{
+    background-color: bisque;
+    border-radius: 8px;
+}
+
+.proposition-recettes{
+    background-color: bisque;
+    padding:80px 10px 80px 10px;
+}
+
 /* contact */
 
 .container-contact{
-    width: 100%;
-    max-width: 100%;
+    width: 80%;
+    max-width: 80%;
     height: auto;
     box-sizing: border-box;
     margin-top: 40px;
@@ -457,14 +492,14 @@ h1{
 }
 
 .container-call{
-    max-width: 600px;
+    /* max-width: 600px; */
     height: auto;
     margin-bottom: 40px;
     box-sizing: border-box;    
 }
 
 .container-message{
-    max-width: 600px;
+    /* max-width: 600px; */
     height: auto;
     box-sizing: border-box;
 }
@@ -527,13 +562,19 @@ h1{
 
 /* signin */
 
-.container-signIn{
-    max-width: 100%;
-    width: 100%;
+.container-signIn .row{
+    max-width: 90%;
+    width: 90%;
+    margin: 0 auto;    
     box-sizing: border-box;
     height: auto;
     margin-top: 40px;
     margin-bottom: 50px;
+}
+
+.connect{
+    text-align: center;
+    gap: 100px;
 }
 
 .connect, .connect p{
@@ -556,7 +597,7 @@ h1{
 
 .form-signin{
     padding: 20px;
-    max-width: 600px;
+    /* max-width: 600px; */
     height: auto;
     margin: 0 auto;
     text-align: center;
@@ -587,7 +628,7 @@ h1{
 
 .redir-signup{
     padding-top: 200px;
-    max-width: 600px;
+    /* max-width: 600px; */
     height: auto;
     margin: 0 auto;
     text-align: center;
