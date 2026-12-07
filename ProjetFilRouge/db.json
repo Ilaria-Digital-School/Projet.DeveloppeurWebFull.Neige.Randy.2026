@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "nom": "jean pierre",
+      "email": "jean-pierre@jeanjean.fr",
+      "message": "coucou, est-ce que ça marche?",
+      "id": "a6VdWjoMRks"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
