@@ -8,9 +8,11 @@ import { RouterLink } from '@angular/router';
   templateUrl: './header.html',
 })
 export class Header {
+
   isSearchActive = false;
 
   toggleSearch(): void {
     this.isSearchActive = !this.isSearchActive;
   }
+  
 }
