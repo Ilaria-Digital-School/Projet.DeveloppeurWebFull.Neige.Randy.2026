@@ -11,6 +11,12 @@
       "email": "fred@livraison.com",
       "message": "je vous fais un bisou",
       "id": "MAOL2I8qEmE"
+    },
+    {
+      "nom": "fred",
+      "email": "az@gm.com",
+      "message": "test",
+      "id": "k5rzKgWCuu0"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

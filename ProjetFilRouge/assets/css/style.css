@@ -277,7 +277,7 @@ button.navbar-toggler{
     box-sizing: border-box; 
 }
 
-h1{
+.text-img-header h1{
     padding: 20px;
     font-size: 40px;
     width: 100%;
