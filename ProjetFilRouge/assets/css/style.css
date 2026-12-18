@@ -492,11 +492,11 @@ button.navbar-toggler{
 }
 
 .container-call{
-    /* max-width: 600px; */
     height: auto;
     margin-bottom: 40px;
     box-sizing: border-box;    
 }
+
 
 .container-message{
     /* max-width: 600px; */
@@ -626,41 +626,57 @@ button.navbar-toggler{
     padding: 20px;
 }
 
-.redir-signup{
-    padding-top: 200px;
-    /* max-width: 600px; */
-    height: auto;
-    margin: 0 auto;
-    text-align: center;
-    color: white;
-    background-image:url(/assets/images/img-signin.webp);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    border-radius: 15px;
-     
-}  
-
-.redir-signup h2{
-    padding: 30px; 
-}  
-
-.redir-signup p{
-    padding: 30px;
-}  
-
-.redir-signup button{
-    background-color: white;
-    color: black;
-    padding: 5px 15px 5px 15px;
-    margin-top: 20px;
-    margin-bottom: 150px;
-    border: none;
-    border-radius: 120px 120px 120px 120px / 95px 95px 95px 95px;;
-    cursor: pointer;
-    min-height: 50px;
-    min-width: 150px;
-}  
+.redir-signup {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 520px;
+  padding: 15px 15px;
+  text-align: center;
+  color: white;
+  background-color: black;
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.9) 90%),
+    url(../images/img-signin.webp);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  border-radius: 15px;
+}
+ 
+.redir-signup h2 {
+  padding: 0;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+ 
+.redir-signup p {
+  padding: 0px;
+}
+ 
+.redir-signup button {
+  background-color: white;
+  color: black;
+  padding: 10px 25px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 120px 120px 120px 120px / 95px 95px 95px 95px;
+  cursor: pointer;
+  min-height: 50px;
+  min-width: 150px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+ 
+.redir-signup button:hover,
+.redir-signup button:focus-visible {
+  background-color: white;
+  color: black;
+  transform: translateY(-2px);
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
 
 /* footer */
 
